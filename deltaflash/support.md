@@ -23,7 +23,9 @@ I read every message and reply as soon as I can.
 **Do I need an account or internet?** No. Delta Flash has no accounts and runs
 offline.
 
-**Where is my progress saved?** On your phone only. Deleting the game removes it.
+**Where is my progress saved?** On your phone, and in your own private iCloud if
+you're signed in, so it comes back if you reinstall or get a new phone. To clear it
+everywhere, use Reset Progress in Settings.
 
 **How do I change the rules, map, or mode?** Tap PLAY, then use the MODE, STAGE, and
 RULES tabs. QUICK PLAY on the home screen repeats your last setup.
